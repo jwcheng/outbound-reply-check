@@ -1,0 +1,6 @@
+[
+  { "id": "l1", "campaign": "demo", "email": "ada@northwind.example", "first_name": "Ada", "last_name": "Example", "company_name": "Northwind Demo", "payload": { "linkedIn": "https://linkedin.com/in/Ada-Example?utm=x" } },
+  { "id": "l2", "campaign": "demo", "email": "ben@contoso.example", "first_name": "Ben", "last_name": "Sample", "company_name": "Contoso Demo", "payload": {} },
+  { "id": "l3", "campaign": "demo", "email": "cleo@fabrikam.example", "first_name": "Cleo", "last_name": "Placeholder", "company_name": "Fabrikam Demo", "payload": { "linkedIn": "https://www.linkedin.com/in/cleo-placeholder" } },
+  { "id": "l4", "campaign": "demo", "email": "dev@newco.example", "first_name": "Dev", "last_name": "Testcase", "company_name": "New Company", "payload": {} }
+]

@@ -1,0 +1,47 @@
+{
+  "totalCount": 4,
+  "items": [
+    {
+      "id": "c1",
+      "lastMessageAt": "2026-01-12T09:30:00Z",
+      "lastMessageSender": "CORRESPONDENT",
+      "totalMessages": 2,
+      "correspondentProfile": { "profileUrl": "https://www.linkedin.com/in/ada-example/", "firstName": "Ada", "lastName": "Example", "companyName": "Northwind Demo" },
+      "messages": [
+        { "createdAt": "2026-01-10T09:00:00Z", "sender": "ME", "body": "Want me to send it over?" },
+        { "createdAt": "2026-01-12T09:30:00Z", "sender": "CORRESPONDENT", "body": "Sure, go ahead." }
+      ]
+    },
+    {
+      "id": "c2",
+      "lastMessageAt": "2026-01-14T15:00:00Z",
+      "lastMessageSender": "ME",
+      "totalMessages": 3,
+      "correspondentProfile": { "profileUrl": "https://www.linkedin.com/in/ben-sample", "firstName": "Ben", "lastName": "Sample", "companyName": "Contoso Demo" },
+      "messages": [
+        { "createdAt": "2026-01-11T10:00:00Z", "sender": "ME", "body": "How does your team handle this today?" },
+        { "createdAt": "2026-01-13T10:00:00Z", "sender": "CORRESPONDENT", "body": "Not for us, thanks." },
+        { "createdAt": "2026-01-14T15:00:00Z", "sender": "ME", "body": "No worries, thanks for letting me know." }
+      ]
+    },
+    {
+      "id": "c3",
+      "lastMessageAt": "2026-01-10T09:00:00Z",
+      "lastMessageSender": "ME",
+      "totalMessages": 1,
+      "correspondentProfile": { "profileUrl": "https://www.linkedin.com/in/cleo-placeholder", "firstName": "Cleo", "lastName": "Placeholder", "companyName": "Fabrikam Demo" },
+      "messages": [{ "createdAt": "2026-01-10T09:00:00Z", "sender": "ME", "body": "Want me to send it over?" }]
+    },
+    {
+      "id": "c4",
+      "lastMessageAt": "2026-01-15T11:00:00Z",
+      "lastMessageSender": "CORRESPONDENT",
+      "totalMessages": 2,
+      "correspondentProfile": { "profileUrl": "https://www.linkedin.com/in/dev-testcase", "firstName": "Dev", "lastName": "Testcase", "companyName": "Old Company" },
+      "messages": [
+        { "createdAt": "2026-01-14T09:00:00Z", "sender": "ME", "body": "Want me to send it over?" },
+        { "createdAt": "2026-01-15T11:00:00Z", "sender": "CORRESPONDENT", "body": "I moved companies." }
+      ]
+    }
+  ]
+}
